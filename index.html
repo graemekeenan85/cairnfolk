@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Cairnfolk</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Cairnfolk, a settlement-building game for one player, or for two on their own phones.">
+<meta name="theme-color" content="#0c0f10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cairnfolk">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="tex_color.webp">
+<link rel="preload" as="image" href="tex_detail.webp">
+</head>
+<body>
+<canvas id="view" aria-label="The island"></canvas>
+<div id="load"><h1>Cairnfolk</h1><p>Stacking the first stones</p></div>
+
+<section id="title" hidden></section>
+
+<div id="hud" hidden>
+  <header id="top"><div id="res"></div><div id="clock"></div></header>
+  <button id="goal" type="button"></button>
+  <div id="herald" hidden></div>
+  <div id="toasts" aria-live="polite"></div>
+  <canvas id="mini" width="10" height="10" aria-label="Small map"></canvas>
+  <div id="bar" hidden></div>
+  <nav id="dock"></nav>
+</div>
+<aside id="sheet" hidden></aside>
+<div id="modal" hidden></div>
+
+<script src="web.js"></script>
+<script src="three.min.js"></script>
+<script src="data.js"></script>
+<script src="ages.js"></script>
+<script src="sim.js"></script>
+<script src="world.js"></script>
+<script src="ai.js"></script>
+<script src="missions.js"></script>
+<script src="challenges.js"></script>
+<script src="ext/ext.js"></script>
+<script src="ext/guide.js"></script>
+<script src="ext/headlines.js"></script>
+<script src="ext/feed.js"></script>
+<script src="ext/bigstory.js"></script>
+<script src="ext/newsdesk.js"></script>
+<script src="ext/recap.js"></script>
+<script src="ext/advisor.js"></script>
+<script src="ext/health.js"></script>
+<script src="ext/weather.js"></script>
+<script src="ext/conflict.js"></script>
+<script src="ext/exchange.js"></script>
+<script src="ext/orders.js"></script>
+<script src="ext/learning.js"></script>
+<script src="ext/folklife.js"></script>
+<script src="ext/council.js"></script>
+<script src="ext/renown.js"></script>
+<script src="ext/voyages.js"></script>
+<script src="ext/accord.js"></script>
+<script src="ext/outlaws.js"></script>
+<script src="ext/worldtales.js"></script>
+<script src="ext/ages.js"></script>
+<script src="kit.js"></script>
+<script src="fine.js"></script>
+<script src="buildings.js"></script>
+<script src="folk.js"></script>
+<script src="textures.js"></script>
+<script src="models.js"></script>
+<script src="head.js"></script>
+<script src="rig.js"></script>
+<script src="anim.js"></script>
+<script src="parts.js"></script>
+<script src="ages3d.js"></script>
+<script src="sound.js"></script>
+<script src="surface.js"></script>
+<script src="sky.js"></script>
+<script src="post.js"></script>
+<script src="water.js"></script>
+<script src="ground.js"></script>
+<script src="grass.js"></script>
+<script src="fx.js"></script>
+<script src="lod.js"></script>
+<script src="battle.js"></script>
+<script src="moods.js"></script>
+<script src="maker.js"></script>
+<script src="render.js"></script>
+<script src="street.js"></script>
+<script src="site.js"></script>
+<script src="speed.js"></script>
+<script src="lib/jsqr.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="duo.js"></script>
+<script src="pair.js"></script>
+<script src="duoui.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

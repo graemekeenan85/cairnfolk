@@ -1,0 +1,1 @@
+const Models={defs:{},add(e,s){this.defs[e]=s},make(e,s){const o={};for(const d in this.defs)if(!s||s.includes(d))try{o[d]=this.defs[d](e,Kit)}catch(e){console.error("model "+d,e)}return o}};"undefined"!=typeof module&&(globalThis.Models=Models,module.exports=Models);
