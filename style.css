@@ -93,4 +93,7 @@ body::before, body::after { content: ""; position: absolute; left: 0; right: 0; 
 #duoaway { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; padding: 20px; background: #080b0c99; } #duoaway > div { background: #131819f2; border: 1px solid var(--line); border-radius: 16px; padding: 20px; width: min(420px, 100%); box-shadow: 0 20px 70px #000a; }
 
 #hud > #names { position: absolute; inset: 0; overflow: hidden; pointer-events: none; } #names span { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 14px; font-weight: 600; line-height: 1; padding: 4px 7px 5px; border-radius: 7px; background: #111516b8; border: 1px solid transparent; color: var(--ink); text-shadow: 0 1px 2px #000; opacity: 0; transition: opacity .25s; will-change: transform; } #names span.on { opacity: 1; } #names span.them { color: #fff; }
+
+.gr { display: inline-block; width: 11px; height: 11px; margin-right: 5px; vertical-align: -1px; } .gr3 { background: #58cf7d; border-radius: 50%; } .gr2 { background: #ffc53a; clip-path: polygon(50% 0, 100% 100%, 0 100%); } .gr1 { background: #ff6a55; clip-path: polygon(22% 0, 50% 28%, 78% 0, 100% 22%, 72% 50%, 100% 78%, 78% 100%, 50% 72%, 22% 100%, 0 78%, 28% 50%, 0 22%); } .gr4 { background: linear-gradient(90deg, #c9d0d4 36%, #0000 36% 64%, #c9d0d4 64%); }
+.key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 2px 0 4px; font-size: 14px; } .keyp { margin: 0 0 10px; }
 .row.nm { align-items: center; justify-content: space-between; margin: 0 0 12px; } .row.nm .seg { width: 150px; flex: none; }
