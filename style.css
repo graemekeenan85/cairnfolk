@@ -101,4 +101,7 @@ select { font: inherit; padding: 9px 10px; min-height: 44px; border: 1px solid v
 .key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 2px 0 4px; font-size: 14px; } .keyp { margin: 0 0 10px; }
 .row.nm { align-items: center; justify-content: space-between; margin: 0 0 12px; } .row.nm .seg { width: 150px; flex: none; }
 
+.supply { background: var(--well); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px 6px; margin: 0 0 10px; } .supply h3 { display: flex; align-items: center; gap: 8px; margin: 0; } .supply h3 img { width: 28px; height: 28px; } .supply h3 small { margin-left: auto; } .supply p { margin: 2px 0 4px; } .supply .no { flex: none; width: 24px; height: 24px; line-height: 24px; border-radius: 12px; text-align: center; background: var(--sun); color: #1a1408; } .supply .now { text-align: center; padding: 0 10px; color: var(--sun); } .supply .even { width: 100%; margin: 2px 0 4px; }
+.site span.meter { display: block; margin: 5px 0; } .site .got { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; } .site .got img { width: 22px; height: 22px; } .sites { margin: 0 0 8px; } .sites i { display: flex; } .sites i img { width: 34px; height: 34px; margin-left: -8px; }
+
 #webline { white-space: pre-line; }
